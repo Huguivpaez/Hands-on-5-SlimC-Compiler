@@ -1,0 +1,29 @@
+VALIDACION DE SLIMC - 2 de diciembre de 2026
+
+Entorno: Windows; GCC 6.3.0; WinFlexBison 2.5.25
+Generadores: Bison 3.8.2 y Flex 2.6.4
+Compilacion C11: -Wall -Wextra -Wpedantic -O2
+Resultado de compilacion: correcta, sin advertencias.
+Bison: 0 conflictos; comprobado con -Wall -Wcounterexamples y %expect 0.
+
+Pruebas automatizadas: 42 de 42 correctas.
+Comando: python tests/run_tests.py
+Formato de conteos: (lexicos, sintacticos, semanticos).
+
+correcto.c:             (0, 0, 0) ACCEPT, salida 0
+errores_semanticos.c:   (0, 0, 7) REJECT, salida 1
+errores.c:              (1, 2, 8) REJECT, salida 1
+extendido.c:            (0, 0, 0) ACCEPT, salida 0
+
+Cobertura: directivas intercaladas; proteccion de macros y const; ambitos,
+parametros y sombreado; tipos en asignaciones, inicializaciones, argumentos
+y retornos; aridad; funciones, recursion y referencias adelantadas; operadores
+relacionales y logicos; condiciones numericas; comentarios y lineas CRLF;
+errores lexicos, recuperacion multiple y recuperacion al cerrar un bloque;
+firma de main; registro y uso de printf; cadenas con escapes.
+
+El caso semantico reproduce errores en las lineas 3, 22, 23, 24, 25, 27 y 31.
+El caso mixto conserva esas lineas y agrega errores en 35, 36, 37 y 38.
+El diagnostico de la linea 38 comprueba continuidad tras la recuperacion.
+
+Las salidas completas de los cuatro casos se guardan en esta misma carpeta.

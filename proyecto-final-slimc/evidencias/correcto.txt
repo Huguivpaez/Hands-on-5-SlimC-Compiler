@@ -1,0 +1,23 @@
+
+TABLA DE SIMBOLOS
+Nombre             Categoria    Tipo     Ambito             Aridad  Constante
+printf             biblioteca   int      global             var     no       
+LIMITE             macro        int      global             0       si       
+BASE               constante    int      global             0       si       
+calcular           funcion      int      global             2       no       
+promedio           funcion      double   global             2       no       
+main               funcion      int      global             0       no       
+a                  parametro    int      calcular#1         0       no       
+b                  parametro    int      calcular#1         0       no       
+suma               variable     int      calcular#1         0       no       
+a                  parametro    int      promedio#2         0       no       
+b                  parametro    int      promedio#2         0       no       
+x                  variable     int      main#3             0       no       
+total              variable     int      main#3             0       no       
+media              variable     double   main#3             0       no       
+
+Errores lexicos: 0
+Errores sintacticos: 0
+Errores semanticos: 0
+TOTAL: 0
+ACCEPT

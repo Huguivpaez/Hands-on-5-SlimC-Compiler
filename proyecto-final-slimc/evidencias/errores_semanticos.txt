@@ -1,0 +1,33 @@
+Error semantico en linea 3: macro 'LIMITE' ya definida.
+Error semantico en linea 22: no se puede asignar un valor a la constante 'BASE'.
+Error semantico en linea 23: la funcion 'calcular' espera 2 argumento(s), pero recibio 1.
+Error semantico en linea 24: variable 'a' no declarada en el ambito actual.
+Error semantico en linea 25: tipo incompatible en argumento 1 de 'calcular' (se esperaba 'int', se recibio 'double').
+Error semantico en linea 27: variable 'noDeclarada' no declarada en condicion 'if'.
+Error semantico en linea 31: variable 'contador' no declarada en condicion 'while'.
+
+TABLA DE SIMBOLOS
+Nombre             Categoria    Tipo     Ambito             Aridad  Constante
+printf             biblioteca   int      global             var     no       
+LIMITE             macro        int      global             0       si       
+BASE               constante    int      global             0       si       
+calcular           funcion      int      global             2       no       
+promedio           funcion      double   global             2       no       
+main               funcion      int      global             0       no       
+a                  parametro    int      calcular#1         0       no       
+b                  parametro    int      calcular#1         0       no       
+suma               variable     int      calcular#1         0       no       
+a                  parametro    int      promedio#2         0       no       
+b                  parametro    int      promedio#2         0       no       
+x                  variable     int      main#3             0       no       
+total              variable     int      main#3             0       no       
+media              variable     double   main#3             0       no       
+falta              variable     int      main#3             0       no       
+invisible          variable     int      main#3             0       no       
+incompatible       variable     int      main#3             0       no       
+
+Errores lexicos: 0
+Errores sintacticos: 0
+Errores semanticos: 7
+TOTAL: 7
+REJECT

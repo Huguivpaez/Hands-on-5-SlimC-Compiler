@@ -1,0 +1,25 @@
+
+TABLA DE SIMBOLOS
+Nombre             Categoria    Tipo     Ambito             Aridad  Constante
+printf             biblioteca   int      global             var     no       
+FACTOR             constante    double   global             0       si       
+MAX                macro        int      global             0       si       
+PI                 macro        double   global             0       si       
+MENSAJE            macro        cadena   global             0       si       
+BASE               constante    int      global             0       si       
+escalar            funcion      double   global             2       no       
+main               funcion      int      global             0       no       
+a                  parametro    int      escalar#1          0       no       
+b                  parametro    double   escalar#1          0       no       
+factor             constante    double   escalar#1          0       si       
+resultado          variable     double   escalar#1          0       no       
+interno            variable     int      escalar#3          0       no       
+x                  variable     int      main#6             0       no       
+x                  variable     double   main#7             0       no       
+y                  variable     double   main#6             0       no       
+
+Errores lexicos: 0
+Errores sintacticos: 0
+Errores semanticos: 0
+TOTAL: 0
+ACCEPT
